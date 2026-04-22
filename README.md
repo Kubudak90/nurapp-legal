@@ -14,4 +14,4 @@ Değişiklikleri `main` branch'e push edince GitHub Pages otomatik yayınlar.
 
 ## İletişim
 
-`contact@nurapp.com` (placeholder — güncellenecek)
+`huseyinarslan@duck.com`
