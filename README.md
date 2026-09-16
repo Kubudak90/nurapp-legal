@@ -1,6 +1,6 @@
-# Nur — Kur'an Meal · Legal
+# Vaktane — Kur’an ve İbadet · Legal
 
-Bu repo, **Nur — Kur'an Meal** iOS uygulamasının hukuki dokümanlarını barındırır.
+Bu repo, **Vaktane — Kur’an ve İbadet** iOS uygulamasının hukuki dokümanlarını barındırır.
 
 🔗 **Canlı:** https://kubudak90.github.io/nurapp-legal/
 
